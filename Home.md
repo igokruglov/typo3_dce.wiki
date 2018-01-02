@@ -1,0 +1,1 @@
+This extension does the following two things: 1) adds content editable markers to the tempate of the dce element at the time when it was created/saved; 2) it forces the wrapContentWithDropZone function to be executed when instance of the DCE element is created on the frontend. Adding the above functionality makes DCE elements to be editable in front-editing mode.
